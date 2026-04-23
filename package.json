@@ -1,0 +1,47 @@
+{
+  "name": "@beatsphere/expo-secure-token-manager",
+  "version": "0.1.0",
+  "description": "Resilient wrapper around expo-secure-store with retry logic for iOS Keychain and Android Keystore errors",
+  "main": "build/index.js",
+  "types": "build/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "tsc",
+    "clean": "rm -rf build"
+  },
+  "keywords": [
+    "expo",
+    "react-native",
+    "secure-store",
+    "keychain",
+    "keystore",
+    "token",
+    "credentials",
+    "ios",
+    "android",
+    "retry"
+  ],
+  "author": "BeatSphere <hello@beatsphere.live>",
+  "license": "MIT",
+  "homepage": "https://github.com/Beatsphere/expo-secure-token-manager#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Beatsphere/expo-secure-token-manager.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Beatsphere/expo-secure-token-manager/issues"
+  },
+  "peerDependencies": {
+    "expo-secure-store": ">=13.0.0",
+    "react-native": ">=0.74.0"
+  },
+  "devDependencies": {
+    "expo-secure-store": "^14.0.0",
+    "react-native": "^0.76.0",
+    "typescript": "^5.0.0"
+  },
+  "files": [
+    "build",
+    "src"
+  ]
+}
